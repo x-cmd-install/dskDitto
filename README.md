@@ -14,15 +14,15 @@ x install dskDitto
 
 ## Code insight
 
-Total: **13,118** lines of code across **91** files in the top 5 languages.
+Total: **15,852** lines of code across **119** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 12,927 | 721 | 1,947 | 83 |
+| Go | 15,661 | 988 | 2,398 | 111 |
 | Makefile | 122 | 9 | 29 | 1 |
 | Python | 60 | 11 | 16 | 1 |
 | Zsh | 9 | 3 | 4 | 2 |
-| Markdown | 0 | 637 | 267 | 4 |
+| Markdown | 0 | 657 | 274 | 4 |
 
 ## Source
 
@@ -31,8 +31,8 @@ Total: **13,118** lines of code across **91** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.8.0` (2026-12-08)
-- **Last commit**: 2026-12-08
+- **Latest**: `v0.10.0` (2026-12-13)
+- **Last commit**: 2026-12-13
 
 ## Popularity
 
@@ -40,18 +40,18 @@ Total: **13,118** lines of code across **91** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 4 · **Open PRs**: 0 · **Closed issues**: 19 · **Open issues**: 3 · **Commits**: 269
+- **Releases**: 11 · **Merged PRs**: 4 · **Open PRs**: 0 · **Closed issues**: 22 · **Open issues**: 0 · **Commits**: 276
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-13 | 2 | 0 | 0 | 1 | 0 | 2 |
-| 90d | 2026-09-13 | 2 | 1 | 0 | 5 | 2 | 7 |
-| last180d | 2026-06-15 | 7 | 2 | 0 | 13 | 3 | 21 |
-| 360d | 2025-12-17 | 8 | 4 | 0 | 16 | 3 | 84 |
-| last720d | 2024-12-22 | 8 | 4 | 0 | 17 | 3 | 187 |
+| 30d | 2026-11-13 | 4 | 0 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-14 | 4 | 0 | 0 | 1 | 0 | 9 |
+| 90d | 2026-09-14 | 5 | 1 | 0 | 7 | 0 | 14 |
+| last180d | 2026-06-16 | 10 | 2 | 0 | 16 | 0 | 28 |
+| 360d | 2025-12-18 | 11 | 4 | 0 | 19 | 0 | 74 |
+| last720d | 2024-12-23 | 11 | 4 | 0 | 20 | 0 | 194 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for dskDitto lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:47:24Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:52:40Z._
