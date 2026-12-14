@@ -14,11 +14,11 @@ x install dskDitto
 
 ## Code insight
 
-Total: **15,852** lines of code across **119** files in the top 5 languages.
+Total: **16,124** lines of code across **142** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 15,661 | 988 | 2,398 | 111 |
+| Go | 15,933 | 1,101 | 2,465 | 134 |
 | Makefile | 122 | 9 | 29 | 1 |
 | Python | 60 | 11 | 16 | 1 |
 | Zsh | 9 | 3 | 4 | 2 |
@@ -40,18 +40,18 @@ Total: **15,852** lines of code across **119** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 4 · **Open PRs**: 0 · **Closed issues**: 22 · **Open issues**: 0 · **Commits**: 276
+- **Releases**: 11 · **Merged PRs**: 4 · **Open PRs**: 0 · **Closed issues**: 22 · **Open issues**: 0 · **Commits**: 277
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 4 | 0 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-14 | 4 | 0 | 0 | 1 | 0 | 9 |
-| 90d | 2026-09-14 | 5 | 1 | 0 | 7 | 0 | 14 |
-| last180d | 2026-06-16 | 10 | 2 | 0 | 16 | 0 | 28 |
-| 360d | 2025-12-18 | 11 | 4 | 0 | 19 | 0 | 74 |
-| last720d | 2024-12-23 | 11 | 4 | 0 | 20 | 0 | 194 |
+| 30d | 2026-11-14 | 4 | 0 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-15 | 4 | 0 | 0 | 1 | 0 | 10 |
+| 90d | 2026-09-15 | 5 | 1 | 0 | 7 | 0 | 15 |
+| last180d | 2026-06-17 | 10 | 2 | 0 | 16 | 0 | 29 |
+| 360d | 2025-12-19 | 11 | 4 | 0 | 19 | 0 | 75 |
+| last720d | 2024-12-24 | 11 | 4 | 0 | 20 | 0 | 195 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for dskDitto lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:52:40Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:56:48Z._
