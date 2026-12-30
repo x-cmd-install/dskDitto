@@ -46,12 +46,12 @@ Total: **16,124** lines of code across **142** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 5 | 1 | 0 | 7 | 0 | 0 |
-| last180d | 2026-07-02 | 10 | 2 | 0 | 16 | 0 | 0 |
-| 360d | 2026-01-03 | 11 | 3 | 0 | 17 | 0 | 0 |
-| last720d | 2025-01-08 | 11 | 4 | 0 | 20 | 0 | 195 |
+| 30d | 2026-11-30 | 4 | 0 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-31 | 4 | 0 | 0 | 0 | 0 | 10 |
+| 90d | 2026-10-01 | 5 | 1 | 0 | 7 | 0 | 14 |
+| last180d | 2026-07-03 | 10 | 1 | 0 | 16 | 0 | 26 |
+| 360d | 2026-01-04 | 11 | 3 | 0 | 17 | 0 | 69 |
+| last720d | 2025-01-09 | 11 | 4 | 0 | 20 | 0 | 195 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for dskDitto lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:03:44Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:18:38Z._
